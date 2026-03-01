@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #EF4444;
+  /* red-500 */
+  --color-dark: #000000;
+  --color-dark-gray: #111827;
+
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-black text-white font-sans;
+  background: radial-gradient(circle at top, #111827 0%, #000000 100%);
+  min-height: 100vh;
+}
+
+.glass {
+  @apply bg-gray-900/50 backdrop-blur-md border border-gray-800;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-red-500 to-red-600 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 shadow-lg shadow-red-500/20;
+
+  &:hover {
+    @apply scale-105;
+  }
+
+  &:active {
+    @apply scale-95;
+  }
+}
+
+.input-field {
+  @apply bg-gray-800 border border-gray-700 text-white rounded-xl p-4 outline-none transition-colors w-full;
+
+  &:focus {
+    @apply border-red-500;
+  }
+}
+
+/* Custom DatePicker Overrides - Using standard CSS for high specificity */
+.react-datepicker {
+  background-color: var(--color-dark-gray) !important;
+  border-color: #1f2937 !important;
+  /* gray-800 */
+  color: white !important;
+  border-radius: 1rem !important;
+  padding: 1rem !important;
+  font-family: inherit !important;
+}
+
+.react-datepicker__header {
+  background-color: var(--color-dark-gray) !important;
+  border-bottom-color: #1f2937 !important;
+  border-top-left-radius: 1rem !important;
+  border-top-right-radius: 1rem !important;
+}
+
+.react-datepicker__day-name,
+.react-datepicker__time-name {
+  color: #9ca3af !important;
+  /* gray-400 */
+}
+
+.react-datepicker__day {
+  color: #9ca3af !important;
+
+  &:hover {
+    background-color: #1f2937 !important;
+    color: white !important;
+  }
+}
+
+.react-datepicker__day--selected {
+  background-color: var(--color-primary) !important;
+  color: white !important;
+}
+
+.react-datepicker__current-month {
+  color: white !important;
+}
+
+.react-datepicker__time-container {
+  border-left-color: #1f2937 !important;
+  background-color: var(--color-dark-gray) !important;
+}
+
+.react-datepicker__time-box {
+  background-color: var(--color-dark-gray) !important;
+}
+
+.react-datepicker__time-list-item {
+  color: #9ca3af !important;
+  background-color: var(--color-dark-gray) !important;
+
+  &:hover {
+    background-color: #1f2937 !important;
+  }
+}
+
+.react-datepicker__time-list-item--selected {
+  background-color: var(--color-primary) !important;
+  color: white !important;
+  font-weight: bold !important;
+}

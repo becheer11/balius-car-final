@@ -1,0 +1,24 @@
+# Dependencies
+/frontend/node_modules
+/backend/vendor
+
+# Build
+/frontend/dist
+
+# Environment
+.env
+/frontend/.env
+/backend/.env
+
+# Local Uploads (now using Cloudinary)
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PHP logs
+*.log
